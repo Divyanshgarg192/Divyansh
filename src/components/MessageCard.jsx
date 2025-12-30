@@ -27,7 +27,6 @@ See you on the 4th.
 
 Take care,
 Happy 22nd 🎉
--Divyansh
 
 `;
 
